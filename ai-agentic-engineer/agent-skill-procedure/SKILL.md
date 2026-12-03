@@ -49,6 +49,20 @@ No la uses para responder una consulta de negocio como si fueras el agente final
 
 ## Flujo de trabajo
 
+### 0. Confirmar el caso de uso antes de diseñar
+
+Antes de crear, modificar o especializar un procedimiento, verifica si el usuario ya proporcionó un **caso de uso** suficientemente claro. El caso de uso debe permitir identificar, como mínimo, el objetivo del agente, la situación o intención que activa el flujo y el resultado esperado.
+
+- Si el caso de uso ya está descrito de forma explícita en el mensaje, contexto, documento o procedimiento entregado, reutiliza esa información y continúa sin volver a preguntarlo.
+- Si no está presente o es demasiado general para diseñar un procedimiento especializado, solicita primero el caso de uso en una pregunta breve y directa.
+- No inventes ni supongas el caso de uso a partir del nombre de la skill, del canal o de una intención genérica.
+- Mientras el caso de uso requerido no esté disponible, no redactes un procedimiento especializado ni presentes un flujo como definitivo. Puedes indicar qué información falta y ofrecer una plantilla breve para que el usuario la complete.
+- Esta solicitud es obligatoria y tiene prioridad sobre la regla de “detectar vacíos sin bloquear” cuando la ausencia del caso de uso impida definir el objetivo, activador o resultado del procedimiento.
+
+Pregunta recomendada cuando falte el contexto:
+
+> ¿Cuál es el caso de uso específico que debe resolver el agente? Indica qué solicita el cliente, qué debe lograr el agente y cuál debe ser el resultado final.
+
 ### 1. Identificar el entregable solicitado
 
 Determina si el usuario necesita:
@@ -83,6 +97,7 @@ Respeta la diferencia entre información explícita e inferencias. Si el usuario
 
 ### 3. Detectar vacíos sin bloquear el trabajo
 
+- Primero aplica la validación obligatoria del caso de uso definida en `0. Confirmar el caso de uso antes de diseñar`.
 - Si falta un dato no esencial, redacta el mejor procedimiento posible y deja el dato pendiente claramente identificado.
 - Si el nombre de una herramienta no fue proporcionado, no lo inventes. Usa una descripción funcional entre corchetes, por ejemplo: `[HERRAMIENTA DE CONSULTA — nombre por confirmar]`.
 - Si se conoce el nombre de una herramienta, pero no sus parámetros, conserva el nombre y marca únicamente los parámetros desconocidos como pendientes.
@@ -374,6 +389,8 @@ Cada archivo de `references/` debe describir brevemente su propósito y cuándo 
 
 Revisa la skill creada o modificada con esta lista:
 
+- [ ] El caso de uso fue proporcionado explícitamente o se solicitó antes de diseñar el procedimiento especializado.
+- [ ] Si el caso de uso ya estaba incluido, se reutilizó sin pedirlo nuevamente.
 - [ ] El objetivo describe un resultado concreto.
 - [ ] Los activadores son claros y cubren las expresiones relevantes.
 - [ ] El alcance indica qué casos incluye y excluye cuando sea necesario.
