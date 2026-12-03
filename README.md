@@ -16,7 +16,13 @@ core-skills/
 ├── .templates/                    # Plantillas reutilizables para crear nuevos recursos
 │   └── skill-template.md           # Plantilla estándar para nuevas skills
 │
-├── engineering/                    # Ingeniería de software, arquitectura y DevOps
+├── project-management/
+│   ├── correos-reunion-cliente/     # Crear correo electrónico con estructura ejecutiva.
+│   ├── gtd-system/                  # Gestión de tareas y metodología GTD
+│   └── decision-frameworks/         # Modelos y marcos para la toma de decisiones
+│
+├── ai-agentic-engineer/
+│   ├── agent-skill-procedure/       # Crear skill especializado para agentes.
 │   ├── git-workflows/               # Flujos de trabajo y buenas prácticas con Git
 │   ├── python-automation/           # Automatización y desarrollo con Python
 │   └── system-design/               # Diseño de sistemas y arquitectura de software
@@ -26,10 +32,6 @@ core-skills/
 │   ├── investment-analysis/         # Análisis y evaluación de inversiones
 │   └── tax-planning/                # Planificación y conceptos tributarios
 │
-├── productivity-ops/                # Productividad, gestión personal y operaciones
-│   ├── time-blocking/               # Organización y planificación del tiempo
-│   ├── gtd-system/                  # Gestión de tareas y metodología GTD
-│   └── decision-frameworks/         # Modelos y marcos para la toma de decisiones
 │
 ├── ai-and-prompts/                  # Inteligencia artificial, prompts y agentes
 │   ├── coding-assistants/           # Instrucciones y asistentes para programación
